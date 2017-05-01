@@ -15,3 +15,8 @@ Roommate Finder Responses - Google Sheets: <https://goo.gl/q2B8x1>
 [Official Facebook group](https://www.facebook.com/groups/uic.igsa/)<br>
 [Apartment related Facebook group](https://www.facebook.com/groups/10150148885665057/)
 
+### Whatsapp Groups
+
+[UIC Housing](https://chat.whatsapp.com/BF3vBO9FCMfAR2EWKte4Nw)<br>
+[UIC MS CS Admit GRP.](https://chat.whatsapp.com/CZQKeOFJkGiK28c8hytF52) <br>
+[UIC MS CS Finalized](https://chat.whatsapp.com/IzW38YX5b2D0BxDxpjPvlm)<br>
