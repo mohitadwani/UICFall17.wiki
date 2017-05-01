@@ -10,8 +10,8 @@ Roommate Finder Google form: <https://goo.gl/YZp2Zx> <br>
 Roommate Finder Responses - Google Sheets: <https://goo.gl/q2B8x1>
 
 ### Indian Graduate Student Association Links
-[Official Website](https://uicigsa.com/)
-[Facebook page](https://www.facebook.com/uicisa/)
-[Official Facebook group](https://www.facebook.com/groups/uic.igsa/)
+[Official Website](https://uicigsa.com/)<br>
+[Facebook page](https://www.facebook.com/uicisa/)<br>
+[Official Facebook group](https://www.facebook.com/groups/uic.igsa/)<br>
 [Apartment related Facebook group](https://www.facebook.com/groups/10150148885665057/)
 
