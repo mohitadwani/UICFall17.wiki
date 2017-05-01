@@ -1,0 +1,17 @@
+# Welcome to the UIC Fall 17 wiki!
+
+### [Steps after getting an admit.]() - in addition to official [next steps](http://admissions.uic.edu/graduate-professional/application-process/newly-admitted-students)
+
+### [Housing related details]()
+
+
+## Quick Links
+Roommate Finder Google form: <https://goo.gl/YZp2Zx> <br>
+Roommate Finder Responses - Google Sheets: <https://goo.gl/q2B8x1>
+
+### Indian Graduate Student Association Links
+[Official Website](https://uicigsa.com/)
+[Facebook page](https://www.facebook.com/uicisa/)
+[Official Facebook group](https://www.facebook.com/groups/uic.igsa/)
+[Apartment related Facebook group](https://www.facebook.com/groups/10150148885665057/)
+
