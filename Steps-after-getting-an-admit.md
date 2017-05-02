@@ -1,0 +1,31 @@
+### Activate [my.uic](my.uic.edu) account.
+Things needed - 9 digit UIN number and Token which was sent through mail. 
+
+## Get an I20 
+Main link - [Click Here](https://www.ois.uic.edu/students/prospective/obtaining_an_initial_i-20__d_s-2019/)
+
+### Steps to get an I20:
+1. Submit OIS Evidence of Funding<br>
+Amount to Show - $50049 (Refer [this.](https://www.ois.uic.edu/students/prospective/estimated_expenses/))<br>
+Sample Bank Letters and acceptable account types/Source of fundings are given in the Main Link. 
+
+2. Submit OIS Declaration and Certification (DCF form)<br>
+Download the form from [here.](https://www.ois.uic.edu/cms/one.aspx?portalId=1581&pageId=189681)<br>
+
+3. Submit OIS Copy of passport
+
+It takes 5 business days for processing. <br>
+When your I-20/DS-2019 is ready you will receive an email from OIS outlining your shipping options for your immigration document.<br>
+
+Options include:<br>
+
+Regular Post - 4 to 6 weeks for delivery, no package tracking number, free of charge.<br>
+Express Shipping - 5 to 10 days for delivery, package tracking number, charges apply. ($60)
+
+## Apply for VISA
+
+(Work under progress)
+
+## Book Flight Tickets.
+
+## Apartment Search
