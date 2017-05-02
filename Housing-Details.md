@@ -1,10 +1,10 @@
-Engineering Campus is on the East Side.
+College if Engineering is in east campus.
 
 ## Roommate Finder
 Roommate Finder Google form: <https://goo.gl/YZp2Zx> <br>
 Roommate Finder Responses - Google Sheets: <https://goo.gl/q2B8x1>
 
-##Safe Areas/streets to live
+## Safe Areas/streets to live
 
 
 
