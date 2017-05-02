@@ -6,6 +6,8 @@
 
 
 ## Quick Links
+[UIC Application Portal](https://ui2web2.apps.uillinois.edu/BANPROD2/bwskalog.P_DispLoginNon?web_page_id_in=2GI)
+[my.uic](my.uic.edu)
 Roommate Finder Google form: <https://goo.gl/YZp2Zx> <br>
 Roommate Finder Responses - Google Sheets: <https://goo.gl/q2B8x1>
 
