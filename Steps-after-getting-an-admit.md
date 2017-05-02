@@ -36,6 +36,6 @@ Almost all the airlines provide extra baggage option to students. Some flights r
 Head to [Housing Related Details](https://github.com/mohitadwani/UICFall17/wiki/Housing-Details)
 
 ## Things to Pack
-<https://uicigsa.com/list-to-pack/>
+<https://uicigsa.com/list-to-pack/> <br>
 <http://www.happyschools.com/list-of-things-to-carry-to-us-students/> 
 
