@@ -1,4 +1,5 @@
 # Welcome to the UIC Fall 17 wiki!
+<b>Disclaimer:</b> Some information available on this wiki may be specific to College of Engineering or MS CS.
 
 ### [Steps after getting an admit.](https://github.com/mohitadwani/UICFall17/wiki/Steps-after-getting-an-admit) - in addition to official [next steps](http://admissions.uic.edu/graduate-professional/application-process/newly-admitted-students)
 
