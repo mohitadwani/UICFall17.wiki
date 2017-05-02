@@ -4,6 +4,30 @@
 
 ### [Housing related details]()
 
+## Estimated Cost Calculation:
+
+### Tuition fees(2017-18) per Semester <br>
+12 hours or more : $16097<br>
+6-11 hours	 : $11122<br>
+1-5 hours	 : $6167<br>
+
+Total credits for graduation = 36
+### If completed in 3 semesters 
+Course(Credit) 	 : Fees(Base rate+Diff/sem+extra fees per sem+Assessment/sem)<br>
+3 3 3 (12 12 12) : 16097+16097+16097= $48291= 31.35 Lacs<br>
+
+Living expenses:<br>
+$650/Month= $11700= 8Lac (18 months)<br>
+Total= 39 lacs<br>
+
+### If completed in 4 semesters 
+3 3 2 1 (12 12 8 4)   : 16097+16097+18596+6167=$49483 = 32.12 lacs<br>
+
+Living expenses:<br>
+$650/Month= $15600= 10Lac (24 months)<br>
+Total= 42 lacs<br>
+
+PS: Each course is of 4 credits
 
 ## Quick Links
 [UIC Application Portal](https://ui2web2.apps.uillinois.edu/BANPROD2/bwskalog.P_DispLoginNon?web_page_id_in=2GI)<br>
