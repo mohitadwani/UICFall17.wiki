@@ -1,4 +1,4 @@
-### Activate [my.uic](my.uic.edu) account.
+## Activate [my.uic](my.uic.edu) account.
 Things needed - 9 digit UIN number and Token which was sent through mail. 
 
 ## Get an I20 
