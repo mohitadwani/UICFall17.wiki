@@ -1,6 +1,6 @@
 # Welcome to the UIC Fall 17 wiki!
 
-### [Steps after getting an admit.]() - in addition to official [next steps](http://admissions.uic.edu/graduate-professional/application-process/newly-admitted-students)
+### [Steps after getting an admit.](https://github.com/mohitadwani/UICFall17/wiki/Steps-after-getting-an-admit) - in addition to official [next steps](http://admissions.uic.edu/graduate-professional/application-process/newly-admitted-students)
 
 ### [Housing related details](https://github.com/mohitadwani/UICFall17/wiki/Housing-Details)
 
