@@ -1,3 +1,5 @@
+<b>Disclaimer:</b> Some information available on this wiki may be specific to College of Engineering or MS CS.
+
 ## Activate [my.uic](my.uic.edu) account.
 Things needed - 9 digit UIN number and Token which was sent through mail. 
 
