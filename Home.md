@@ -2,7 +2,7 @@
 
 ### [Steps after getting an admit.]() - in addition to official [next steps](http://admissions.uic.edu/graduate-professional/application-process/newly-admitted-students)
 
-### [Housing related details]()
+### [Housing related details](https://github.com/mohitadwani/UICFall17/wiki/Housing-Details)
 
 ## Estimated Cost Calculation:
 
