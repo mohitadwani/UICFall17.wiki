@@ -6,7 +6,7 @@ Roommate Finder Responses - Google Sheets: <https://goo.gl/q2B8x1>
 
 ## Safe Areas/streets to live
 Taylor Street<br>
-
+![UIC Housing ](https://thumb.ibb.co/h479t5/WhatsApp.jpg)
 
 
 ## Websites to search for apartments
