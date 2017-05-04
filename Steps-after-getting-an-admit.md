@@ -22,7 +22,11 @@ When your I-20/DS-2019 is ready you will receive an email from OIS outlining you
 Options include:<br>
 
 Regular Post - 4 to 6 weeks for delivery, no package tracking number, free of charge.<br>
-Express Shipping - 5 to 10 days for delivery, package tracking number, charges apply. ($60)
+Express Shipping - 5 to 10 days for delivery, package tracking number, charges apply. ($59-61)
+
+4. Your finance documents will be verified within 5 working days. You will get an email to choose express delivery on the same day itself. If you do not take any action, your I20 will be processed with normal mail. <br>
+
+It is recommended to opt for express mail. DHL or Fedex, either is fine. Fedex is cheaper by $1.
 
 ## Apply for VISA
 
