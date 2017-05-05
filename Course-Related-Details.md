@@ -1,0 +1,8 @@
+## Course Structure
+### [Graduate Course Description](http://catalog.uic.edu/gcat/course-descriptions/)
+### [Degree Requirements for MS CS only](http://catalog.uic.edu/gcat/colleges-schools/engineering/cs/ms/)
+### For other programs, find your degree requirements [here.](http://catalog.uic.edu/gcat/colleges-schools/)
+You have to choose your college, then your specific program to find the degree requirements. <br>
+Degree requirements page includes - Minimum Semester Hours Required, thesis/project related details. 
+
+### [Google Sheet of MS CS courses offered in spring and fall 17](https://docs.google.com/spreadsheets/d/1HtqJiGXOCUhi2K6gLzZG8BU4Yuq-OjbnfK94MpU2oP0/edit?usp=sharing)
