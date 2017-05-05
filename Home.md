@@ -7,6 +7,10 @@
 
 ## Estimated Cost Calculation:
 
+<b>References:</b> [I20 Amount](https://www.ois.uic.edu/students/prospective/estimated_expenses/)  and [Per semester:](https://registrar.uic.edu/tuition/grad/graduate-tuition-fall-2017-spring-2018) Consider Range 1 and 2 only. <br>
+Range 1 = 12 credit hours or more <br>
+Range 2 = 6 to 11 credit hours
+
 ### Tuition fees(2017-18) per Semester <br>
 12 hours or more : $16097<br>
 6-11 hours	 : $11122<br>
