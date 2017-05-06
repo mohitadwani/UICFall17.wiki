@@ -28,6 +28,8 @@ Express Shipping - 5 to 10 days for delivery, package tracking number, charges a
 
 It is recommended to opt for express mail. DHL or Fedex, either is fine. Fedex is cheaper by $1.
 
+5. Your I20 will be processed and shipped in 2 working days and will reach you in max 5 working days if you have chosen express delivery option. 
+
 ## Apply for VISA
 
 (Work under progress)
