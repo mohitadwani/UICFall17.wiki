@@ -5,6 +5,7 @@
 a. Create account on [this website.](https://cgifederal.secure.force.com/?language=English&country=India)<br>
 b. Apply for VISA, fill the form and make the payment. NEFT is preferred and the quickest<br>
 c. Access the same form after making the NEFT payment and book OFC and VISA interview date. <br>
+Maximum 45 days gap is allowed between OFC and interview date. <br>
 
 ### 3. Pay SEVIS Fee. (Payment should be done minimum 3 working days before your VISA interview.)
 
