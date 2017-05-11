@@ -13,7 +13,9 @@ Maximum 45 days gap is allowed between OFC and interview date. <br>
 <b>Things to keep in mind while booking ticket: </b><br>
 Your classes start from 28 August 2017<br>
 Orientation is on 22 August 2017 <br>
-Almost all the airlines provide extra baggage option to students. Some flights require I20 from the students to provide this facility. Choose your airline accordingly. 
+Almost all the airlines provide extra baggage option to students. Some flights require I20 from the students to provide this facility. Choose your airline accordingly. <br>
+
+Emirates and Qatar Airways pack your laptops in a different safe box and store them separately. 
 
 ## Apartment Search
 Head to [Housing Related Details](https://github.com/mohitadwani/UICFall17/wiki/Housing-Details)
