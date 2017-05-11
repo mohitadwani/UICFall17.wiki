@@ -30,7 +30,7 @@ $650/Month= $11700= 8Lac (18 months)<br>
 Total= 39 lacs<br>
 
 ### If completed in 4 semesters 
-3 3 2 1 (12 12 8 4)   : 16097+16097+18596+6167=$49483 = 32.12 lacs<br>
+3 3 2 1 (12 12 8 4)   : 16097+16097+11122+6167=$49483 = 32.12 lacs<br>
 
 Living expenses:<br>
 $650/Month= $15600= 10Lac (24 months)<br>
