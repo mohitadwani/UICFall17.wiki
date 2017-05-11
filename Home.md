@@ -3,6 +3,8 @@
 
 ### [Steps after getting an admit.](https://github.com/mohitadwani/UICFall17/wiki/Steps-after-getting-an-admit) - in addition to official [next steps](http://admissions.uic.edu/graduate-professional/application-process/newly-admitted-students)
 
+### [Steps after getting I20](https://github.com/mohitadwani/UICFall17/wiki/Steps-after-getting-I20)
+
 ### [Course Related Details](https://github.com/mohitadwani/UICFall17/wiki/Course-Related-Details)
 
 ### [Housing related details](https://github.com/mohitadwani/UICFall17/wiki/Housing-Details)
