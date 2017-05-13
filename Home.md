@@ -9,6 +9,8 @@
 
 ### [Housing related details](https://github.com/mohitadwani/UICFall17/wiki/Housing-Details)
 
+### [Senior's Testimonials](https://drive.google.com/drive/folders/0B272F4JJvIIKV2ktZV9GTkcyQ00?usp=sharing)
+
 ## Estimated Cost Calculation:
 
 <b>References:</b> [I20 Amount](https://www.ois.uic.edu/students/prospective/estimated_expenses/)  and [Per semester:](https://registrar.uic.edu/tuition/grad/graduate-tuition-fall-2017-spring-2018) Consider Range 1 and 2 only. <br>
