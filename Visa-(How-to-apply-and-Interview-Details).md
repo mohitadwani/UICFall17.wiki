@@ -11,4 +11,12 @@ Maximum 45 days gap is allowed between OFC and interview date. <br>
 ### 3. Pay SEVIS Fee. (Payment should be done minimum 3 working days before your VISA interview.)
 <https://www.fmjfee.com/>
 
+## Interview Details
+### [Things to carry](http://imgur.com/a/08Fe4)
+### [Sponsor's Certificate example](http://imgur.com/IGLK05t)
+### [Affidavit of support](http://imgur.com/k1aNJur)
+
+## Q and A
+<https://www.collegepond.com/sample-visa-questions-and-answers/><br>
+[Q&A of Dinesh Anand](https://drive.google.com/file/d/0B-h1C4PGxgX5WDFrNVFnZG9JblE/view?usp=sharing)
 
