@@ -7,7 +7,7 @@
 
 ### [Steps to get I20](https://github.com/mohitadwani/UICFall17/wiki/Steps-to-get-I20)
 
-### [Visa (How to apply and Interview Details)](https://github.com/mohitadwani/UICFall17/wiki/Visa-(How-to-apply-and-Interview-Details))
+### [Visa (How to apply and Interview details, testimonials, questionnaire)](https://github.com/mohitadwani/UICFall17/wiki/Visa-(How-to-apply-and-Interview-Details))
 
 ### [Course Related Details](https://github.com/mohitadwani/UICFall17/wiki/Course-Related-Details)
 
