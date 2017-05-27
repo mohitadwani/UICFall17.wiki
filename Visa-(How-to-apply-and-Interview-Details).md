@@ -18,9 +18,6 @@ Almost all the airlines provide extra baggage option to students. Some flights r
 
 Emirates and Qatar Airways pack your laptops in a different safe box and store them separately. 
 
-## Apartment Search
-Head to [Housing Related Details](https://github.com/mohitadwani/UICFall17/wiki/Housing-Details)
-
 ## Things to Pack
 <https://uicigsa.com/list-to-pack/> <br>
 <http://www.happyschools.com/list-of-things-to-carry-to-us-students/> 
