@@ -20,6 +20,6 @@ Maximum 45 days gap is allowed between OFC and interview date. <br>
 [Sample QnA by Collegepond](https://www.collegepond.com/sample-visa-questions-and-answers/)<br>
 [Q&A of Dinesh Anand](https://drive.google.com/file/d/0B-h1C4PGxgX5WDFrNVFnZG9JblE/view?usp=sharing)
 
-## Visa Interview Testimonials
+## Visa Interview Experiences 
 [Google Doc](https://docs.google.com/document/d/1puLgg5v4E_qXuoKliN8gIF8JtNqA0DTw-0VWBaVGbn4/edit?usp=sharing)
 
