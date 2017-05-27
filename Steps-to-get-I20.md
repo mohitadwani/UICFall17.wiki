@@ -1,6 +1,5 @@
 Main link - [Click Here](https://www.ois.uic.edu/students/prospective/obtaining_an_initial_i-20__d_s-2019/)
 
-### Steps to get an I20:
 1. Submit OIS Evidence of Funding<br>
 Amount to Show - $50049 (Refer [this.](https://www.ois.uic.edu/students/prospective/estimated_expenses/))<br>
 Sample Bank Letters and acceptable account types/Source of fundings are given in the Main Link. 
