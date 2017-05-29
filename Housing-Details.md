@@ -1,4 +1,7 @@
-College of Engineering is in east campus.
+Must watch - <https://www.youtube.com/watch?v=IRHyVSOb__s>  <br>
+[Problem Building Owners](https://www.cityofchicago.org/city/en/depts/bldgs/supp_info/building-code-scofflaw-list.html) <br>
+College of Engineering is in east campus. <br>
+
 
 ## Roommate Finder
 Roommate Finder Google form: <https://goo.gl/YZp2Zx> <br>
@@ -14,6 +17,7 @@ Taylor Street<br>
 [Zumper](https://www.zumper.com/)<br>
 [Trulia](https://www.trulia.com/)<br>
 [Craigslist](https://chicago.craigslist.org/)<br>
+[Hotpads](https://hotpads.com/)<br>
 
 ## Quick Links
 <https://uicigsa.com/housing/>
