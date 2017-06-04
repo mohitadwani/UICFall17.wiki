@@ -1,5 +1,9 @@
 # Welcome to the UIC Fall 17 wiki!
 <b>Disclaimer:</b> Some information available on this wiki may be specific to College of Engineering or MS CS.
+### [**SLACK group**](https://join.slack.com/uicfall2017mscs/signup)
+Signup for discussion on various topics related to UIC in an organized way. Discussions currently going on visas, travelling, scholarships, courses, university related questions n lots more.. <br>
+
+You can't signup without an official uic.edu id.
 
 ### [Checklist](https://github.com/mohitadwani/UICFall17/wiki/Checklist)
 
