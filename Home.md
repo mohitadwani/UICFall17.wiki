@@ -62,6 +62,6 @@ Roommate Finder Responses - Google Sheets: <https://goo.gl/q2B8x1>
 
 ### Whatsapp Groups
 
-[UIC Fall 17](https://chat.whatsapp.com/CmpzjbzKqsT3yTuTwszOw8)  <br>
+[UIC Fall 17](https://chat.whatsapp.com/5CPYfleHaC6ACK8Mzy4xZP)  <br>
 [UIC Housing](https://chat.whatsapp.com/BF3vBO9FCMfAR2EWKte4Nw)<br>
 [UIC MS CS Admit GRP.](https://chat.whatsapp.com/CZQKeOFJkGiK28c8hytF52) <br>
